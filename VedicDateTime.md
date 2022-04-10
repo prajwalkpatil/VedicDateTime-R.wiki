@@ -43,7 +43,7 @@ Students, please do one or more of the following tests before contacting the men
 
 - Hard: Suggest methods of using astronomical data in computing the Calendar data. 
 
-## Solutions of tests
+## Document 
 
-Contributors, please post a link to your test results here.
+Contributors, please post a link to your document here.
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO THE DOCUMENT.
